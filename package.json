@@ -1,0 +1,14 @@
+{
+  "name": "tp-blockchain-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "truffle compile",
+    "migrate": "truffle migrate",
+    "migrate:reset": "truffle migrate --reset",
+    "client": "npm --prefix client run dev"
+  },
+  "devDependencies": {
+    "truffle": "^5.11.5"
+  }
+}
